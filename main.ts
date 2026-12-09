@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "One star for the vacuum, five stars for the couch, and the human keeps leaving — would recommend the belly rubs, not the goodbyes.";
+  "One star for the vacuum, five stars for the couch, and the human keeps abandoning me — would recommend the belly rubs, not the goodbyes.";
 
 const outputDir = process.argv[3] ?? "/output";
 
